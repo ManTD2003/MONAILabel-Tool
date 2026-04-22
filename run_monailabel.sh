@@ -1,0 +1,1 @@
+monailabel start_server --app apps/radiology --studies http://172.16.198.60:8042/dicom-web --port 8000 --conf models segmentation_spleen
